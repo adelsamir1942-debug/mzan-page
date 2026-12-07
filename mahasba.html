@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<title>برنامج محاسبة للمحلات التجارية | دفاتر وقيود وتقارير — ميزان</title>
+<meta name="description" content="برنامج محاسبة للمحلات التجارية من ميزان: الفاتورة بتتحول لقيد، دليل حسابات ودفاتر أستاذ، خزينة ومحافظ وبنوك وشيكات، ضريبة القيمة المضافة، وتقارير ومركز مالي. نسخة تجريبية مجانية على واتساب 01002655282.">
+<link rel="canonical" href="https://adelsamir1942-debug.github.io/mzan-page/mahasba.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="برنامج محاسبة للمحلات التجارية | دفاتر وقيود وتقارير — ميزان">
+<meta property="og:description" content="برنامج محاسبة للمحلات التجارية من ميزان: الفاتورة بتتحول لقيد، دليل حسابات ودفاتر أستاذ، خزينة ومحافظ وبنوك وشيكات، ضريبة القيمة المضافة، وتقارير ومركز مالي. نسخة تجريبية مجانية على واتساب 01002655282.">
+<meta property="og:url" content="https://adelsamir1942-debug.github.io/mzan-page/mahasba.html">
+<meta property="og:image" content="logo.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "هل محتاج أكون محاسب عشان أستخدم ميزان؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "لأ. البرنامج بيعمل القيود من الفواتير، والتقارير بتطلع جاهزة. اللي بيعرف محاسبة هيلاقي دليل الحسابات والقيود ودفاتر الأستاذ زي ما هو متعود، واللي مش محاسب بيشتغل من الفواتير والتقارير."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "هل البرنامج بيطلع تقارير ومركز مالي؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "أيوه، في ميزان تقارير للمبيعات والأرباح، وحركة الخزينة، وأرصدة العملاء والموردين، والمركز المالي."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "هل ينفع لمحل صغير؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "أيوه، ميزان بيبدأ معاك من محل واحد، ولو كبرت وفتحت فرع تاني أو زوّدت مستخدمين، النظام بيمشي معاك."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "هل فيه ضريبة القيمة المضافة؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "أيوه، في صفحة خاصة بضريبة القيمة المضافة بتحسبها على المبيعات والمشتريات."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "فيه نسخة تجريبية؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "أيوه، النسخة التجريبية مجانية. ابعتلنا على واتساب 01002655282."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "إيه الفرق بين النسخة المكتبية والنسخة الأونلاين؟",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "النسخة المكتبية بتتثبت على جهازك ومفعّلة مدى الحياة وبتشتغل من غير إنترنت. النسخة الأونلاين باشتراك شهري أو سنوي، وبتشتغل من أي جهاز على النت وبياناتك على السحابة."
+   }
+  }
+ ]
+}
+</script>
+<style>
+:root {
+  color-scheme: only light;
+  --green-1: #16294f;
+  --green-2: #0f1d3a;
+  --green-3: #091226;
+  --ink: #152238;
+  --ink-2: #55617a;
+  --gold: #d4af37;
+  --gold-2: #e6c65c;
+  --gold-dark: #c9a227;
+  --cream: #f6f3ea;
+  --hairline: #e6e1d3;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #f6f3ea; }
+body {
+  font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+  background: #f6f3ea;
+  color: var(--ink);
+  line-height: 1.8;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 24px 20px 64px; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(165deg, var(--green-1) 0%, var(--green-2) 55%, var(--green-3) 100%);
+  border: 1px solid #233c6b;
+  border-radius: 24px;
+  padding: 40px 24px 36px;
+  text-align: center;
+  color: #e6c65c;
+}
+.hero img.logo {
+  width: 124px; height: 124px;
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  box-shadow: 0 6px 24px rgba(0,0,0,.35);
+  object-fit: cover;
+}
+.hero h1 {
+  font-size: 44px;
+  font-weight: 800;
+  color: var(--gold-2);
+  margin-top: 14px;
+}
+.hero .tag { font-size: 16px; color: #cdd8ee; }
+.hero .price {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 6px 20px;
+  border: 1.5px solid var(--gold);
+  border-radius: 999px;
+  color: var(--gold-2);
+  font-weight: 700;
+  font-size: 15px;
+}
+.hero .intro {
+  font-size: 15px;
+  color: #dbe3f2;
+  max-width: 480px;
+  margin: 18px auto 0;
+}
+.btn-gold {
+  display: inline-block;
+  margin-top: 22px;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.6;
+  background: #d4af37 !important;
+  background-image: none !important;
+  color: #101f3c !important;
+  -webkit-text-fill-color: #101f3c !important;
+  forced-color-adjust: none;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,.3);
+}
+.btn-gold:hover { filter: brightness(1.06); }
+
+/* Sections */
+section { margin-top: 44px; }
+h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--ink);
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--gold);
+  display: inline-block;
+}
+.shot, .videos video {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--hairline);
+  display: block;
+  background: #000;
+}
+.shot { background: #fff; }
+.caption { font-size: 13px; color: var(--ink-2); margin-top: 8px; }
+.videos { display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .videos { grid-template-columns: 1fr 1fr; align-items: start; } }
+
+/* Features */
+.features { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .features { grid-template-columns: 1fr 1fr; } }
+.feature {
+  background: #fff;
+  border: 1px solid var(--hairline);
+  border-right: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+.feature h3 { font-size: 16px; font-weight: 700; color: var(--ink); }
+.feature p { font-size: 14px; color: var(--ink-2); margin-top: 2px; }
+.soon {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #16294f;
+}
+.soon strong { color: #0f1d3a; }
+
+/* Facts */
+.facts { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .facts { grid-template-columns: 1fr 1fr; } }
+.fact {
+  background: #fff;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 15px;
+}
+.fact .k { color: var(--ink-2); }
+.fact .v { font-weight: 700; color: var(--green-1); text-align: left; }
+
+/* Steps */
+.steps { counter-reset: step; display: grid; gap: 12px; }
+.step {
+  background: #fff;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 15px;
+}
+.step::before {
+  counter-increment: step;
+  content: counter(step);
+  display: inline-block;
+  width: 26px; height: 26px;
+  line-height: 26px;
+  text-align: center;
+  background: var(--green-2);
+  color: var(--gold-2);
+  border-radius: 50%;
+  font-weight: 700;
+  margin-left: 10px;
+}
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; align-items: center; }
+.btn-green {
+  background: var(--green-2);
+  color: var(--gold-2);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+}
+.btn-hero-gold {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.6;
+  background: transparent;
+  color: var(--gold-2);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1.5px solid var(--gold);
+}
+.btn-hero-gold:hover { filter: brightness(1.1); }
+.btn-outline {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.6;
+  background: #fff;
+  color: var(--green-1);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1.5px solid var(--green-1);
+}
+.phone-line { font-size: 15px; margin-top: 14px; }
+.phone-line bdi { font-weight: 800; color: var(--green-1); }
+
+/* Footer */
+footer {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1px solid var(--hairline);
+  font-size: 13px;
+  color: var(--ink-2);
+  text-align: center;
+}
+
+.trial-box { margin-top: 14px; }
+.trial-form { display: none; margin-top: 14px; background: #ffffff; border: 1px solid var(--hairline); border-radius: 14px; padding: 18px; text-align: right; }
+.trial-form.open { display: block; }
+.trial-form label { display: block; font-weight: 700; margin: 10px 0 4px; font-size: 15px; }
+.trial-form input, .trial-form textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--hairline); border-radius: 10px; font-family: inherit; font-size: 16px; background: var(--cream); color: var(--ink); }
+.trial-form textarea { min-height: 70px; resize: vertical; }
+.trial-err { color: #b3261e; font-size: 14px; min-height: 20px; margin-top: 8px; }
+.trial-note { font-size: 14px; color: var(--ink-2); margin-top: 8px; }
+.trial-form .check-row { display: flex; align-items: flex-start; gap: 8px; margin-top: 14px; font-weight: 600; cursor: pointer; line-height: 1.6; }
+.trial-form .check-row input[type="checkbox"] { width: 18px; height: 18px; min-width: 18px; margin-top: 6px; accent-color: #0f1d3a; cursor: pointer; }
+.check-row a { color: #0d1b3e; text-decoration: underline; }
+.req { color: #b3261e; }
+.terms { display: grid; gap: 12px; }
+.term { background: #fff; border: 1px solid var(--hairline); border-radius: 12px; padding: 14px; font-size: 15px; line-height: 1.8; }
+
+.wa-help { text-align: center; margin: 10px 0 0; font-size: 14px; }
+.wa-help a { color: var(--ink-2); text-decoration: underline; }
+.wa-fb { margin-top: 10px; padding: 12px; border: 1px solid #d4af37; border-radius: 10px; background: #fffdf6; }
+.wa-fb p { margin: 0 0 8px; font-size: 14px; color: var(--ink-2); }
+.wa-fb a { display: block; text-align: center; padding: 12px; border-radius: 10px; font-weight: 700; text-decoration: none; margin: 8px 0 0; font-size: 15px; }
+.wa-fb a.p1 { background: #0d1b3e; color: #fff; }
+.wa-fb a.p2 { background: #d4af37; color: #101f3c; }
+.wa-fb a.p3 { background: #fff; color: #0d1b3e; border: 1px solid #0d1b3e; }
+.login-line { margin-top: 12px; text-align: center; font-size: 13px; }
+.login-line a { color: var(--gold-2); }
+
+#open-browser-hint{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:10px 12px;background:#0b2d3f;color:#fff;font-size:13px;text-align:center}
+#open-browser-hint[hidden]{display:none}
+#open-browser-hint a{display:inline-block;background:#d4af37;color:#0b2d3f;font-weight:700;padding:9px 16px;border-radius:8px;text-decoration:none;font-size:14px;white-space:nowrap}
+#open-browser-hint a.ob-alt{background:#fff;color:#0b2d3f}
+#open-browser-hint .ob-text{flex:1 1 100%;font-size:13px;line-height:1.7}
+#open-browser-hint #open-browser-copy{background:#d4af37;color:#0b2d3f;font-weight:700;font-size:13px;padding:8px 14px;border-radius:8px;cursor:pointer}
+#open-browser-hint button{background:transparent;border:0;color:#fff;font-size:22px;line-height:1;padding:2px 6px;cursor:pointer;font-family:inherit}
+
+.partner-band{margin:22px 0;padding:22px 18px;border-radius:18px;text-align:center;background:linear-gradient(165deg,#16294f,#0f1d3a);border:1.5px solid var(--gold);color:#fff}
+.partner-band .pb-k{display:table;margin:0 auto 10px;font-size:12px;font-weight:700;color:#16294f;background:var(--gold-2);border-radius:999px;padding:3px 12px;margin-bottom:10px}
+.partner-band h2{margin:0 0 8px;font-size:22px;color:var(--gold-2);border:0;padding:0}
+.partner-band p{margin:0 0 14px;font-size:15px;line-height:1.8;color:#e8ebf3}
+.partner-band a.pb-btn{display:block;padding:14px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;color:#16294f;background:linear-gradient(180deg,#e6c65c,#d4af37)}
+.part1{margin:0}.part1 video{width:100%;display:block;border-radius:12px;background:#0f1d3a;aspect-ratio:16/9}
+
+.crumbs{font-size:13px;opacity:.75;margin:18px 0 0}
+.crumbs a{color:inherit}
+.topnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0 0;font-size:14px}
+.topnav a{color:inherit;text-decoration:none;border:1px solid rgba(0,0,0,.18);border-radius:999px;padding:7px 13px}
+.topnav a.on{font-weight:700;border-color:#b8860b}
+.faq{margin:14px 0 0;padding:0}
+.faq dt{font-weight:700;margin:18px 0 6px}
+.faq dd{margin:0;line-height:1.9}
+.cta-box{margin:34px 0 0;padding:22px 18px;border-radius:16px;background:#0f2a1d;color:#fff;text-align:center}
+.cta-box p{margin:0 0 14px;line-height:1.9}
+.cta-box .btn-gold{display:inline-block}
+.rel{margin:30px 0 0}
+.rel h2{margin-bottom:10px}
+.rel ul{line-height:2;padding-inline-start:20px}
+footer.site{margin:38px 0 26px;font-size:13px;line-height:1.9;opacity:.85}
+footer.site a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="crumbs"><a href="./">ميزان</a> / برنامج محاسبة</p>
+  <nav class="topnav">
+    <a href="./">الرئيسية</a>
+    <a href="kasher.html">برنامج كاشير</a>
+    <a href="mahasba.html" class="on">برنامج محاسبة</a>
+    <a href="makhazen.html">برنامج مخزون</a>
+  </nav>
+  <div class="hero">
+    <h1>برنامج محاسبة للمحلات التجارية — من الفاتورة لقائمة الدخل</h1>
+    <div class="tag">محاسبة سحابية مربوطة بالكاشير والمخزون، للمحلات التجارية والشركات الصغيرة</div>
+    <p class="intro"><p>برنامج المحاسبة اللي بيقعد لوحده على جنب مش بيفيد صاحب المحل بحاجة، لأن الأرقام بتتكتب فيه بعد ما يكون اليوم خلص. ميزان مختلف: الكاشير والمخزون والخزينة والمحاسبة في نظام واحد، فالفاتورة اللي بتطلع الصبح بتلاقيها في الحسابات بنفس اليوم، والتقارير بتطلع من نفس البيانات من غير ما حد يكتب حاجة مرتين.</p></p>
+    <a class="btn-gold" href="https://wa.me/201002655282?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AC%D8%B1%D8%A8%20%D9%85%D9%8A%D8%B2%D8%A7%D9%86" target="_blank" rel="noopener">اطلب النسخة التجريبية على واتساب</a>
+  </div>
+
+  <section>
+    <h2>المحاسبة في ميزان بتبدأ من الفاتورة</h2>
+<p>أغلب المحلات بتقفل يومها وتقعد تجمّع الفواتير عشان تعرف باعت بكام، وبعدها تفتح برنامج محاسبة تاني تكتب فيه نفس الأرقام. في ميزان الخطوة دي مش موجودة: الفاتورة اللي بتطلع من الكاشير بتتسجل في الحسابات على طول، والمشتريات كمان، والخزينة بتتحرك مع كل عملية دفع.</p>
+<div class="steps">
+<div class="step"><h3>الفاتورة بتتحفظ</h3><p>مبيعات أو مشتريات، بتتسجل بالصنف والسعر والعميل، ومش محتاج تكتبها تاني في دفتر.</p></div>
+<div class="step"><h3>القيد بيتكوّن</h3><p>كل عملية ليها أثرها في دليل الحسابات، فدفاتر الأستاذ بتتحدّث لوحدها.</p></div>
+<div class="step"><h3>التقرير بيطلع</h3><p>في آخر الشهر بتشوف المبيعات والمصروفات والخزينة والمركز المالي من نفس البرنامج.</p></div>
+</div>
+  </section>
+
+  <section>
+    <h2>دليل الحسابات والقيود ودفاتر الأستاذ</h2>
+<p>ميزان فيه دليل حسابات كامل، وقيود اليومية، ودفاتر الأستاذ، فاللي اتعلم محاسبة على الأصول هيلاقي نفس المصطلحات ونفس الشكل. ولو صاحب المحل مش محاسب، مش لازم يفتح القيود كل يوم: البرنامج بيعملها من الفواتير، وهو بيراجع النتيجة في التقارير.</p>
+<p>وفي قيد اليومية تقدر تسجل أي عملية ملهاش فاتورة، زي مصروف نثري أو تسوية، عشان الحسابات تفضل مطابقة للواقع.</p>
+  </section>
+
+  <section>
+    <h2>الخزينة والمحافظ والبنوك والشيكات</h2>
+<p>الفلوس مش كلها في الدرج. ميزان بيفرّق بين الخزينة النقدية والمحافظ الإلكترونية والبنك، وكل حركة دفع بتتسجل في مكانها. الشيكات ليها متابعة لوحدها، فتعرف إيه اللي اتحصّل وإيه اللي لسه.</p>
+<p>ولما تقفل الوردية، بتقارن اللي في الدرج باللي المفروض يكون فيه، والفرق بيبان قبل ما يمشي اليوم.</p>
+  </section>
+
+  <section>
+    <h2>ضريبة القيمة المضافة</h2>
+<p>في ميزان صفحة خاصة بضريبة القيمة المضافة بتحسبها على المبيعات والمشتريات، فتجمع لك اللي عليك واللي ليك في مكان واحد بدل ما ترجع للفواتير واحدة واحدة.</p>
+  </section>
+
+  <section>
+    <h2>التقارير والمركز المالي</h2>
+<p>التقارير هي اللي بتخلي المحاسبة مفيدة. في ميزان بتشوف تقرير المبيعات والأرباح، وحركة الخزينة، وأرصدة العملاء والموردين، والمركز المالي، من غير ما تفتح برنامج تاني ولا تستنى آخر السنة.</p>
+<p>ولو عندك أكتر من فرع أو أكتر من مستخدم، كل حركة بتتسجل باسم صاحبها في سجل العمليات، فتعرف مين عمل إيه.</p>
+  </section>
+
+  <section>
+    <h2>العملاء والموردين والآجل</h2>
+<p>البيع بالآجل محتاج متابعة، مش ذاكرة. ميزان فيه دليل عملاء ودليل موردين، ورصيد كل عميل وكشف حساب، فاللي عليه فلوس بيبان، واللي ليه كمان. والموردين بنفس الطريقة، عشان تعرف إنت مدين لكام ومين لسه ماوردش.</p>
+  </section>
+
+  <section>
+    <h2>نسختين من ميزان: مكتبية وأونلاين</h2>
+<p>ميزان بيجي بنسختين، وكل واحدة ليها استخدامها:</p>
+<div class="features">
+<div class="feature"><h3>النسخة المكتبية</h3><p>بتتثبت على جهازك، مفعّلة مدى الحياة، وبتشتغل من غير إنترنت.</p></div>
+<div class="feature"><h3>النسخة الأونلاين</h3><p>اشتراك شهري أو سنوي، بتشتغل من أي جهاز على النت وبياناتك على السحابة.</p></div>
+</div>
+<p>يعني عندك اختيارين: نسخة مفعّلة مدى الحياة على جهازك، ونسخة أونلاين باشتراك شهري أو سنوي.</p>
+<p><strong>للاشتراك في النسخة المكتبية تواصل على واتساب 01002655282</strong></p>
+<a class="btn-gold" href="https://wa.me/201002655282?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D9%8A%D8%A9%20%D9%85%D9%86%20%D9%85%D9%8A%D8%B2%D8%A7%D9%86" target="_blank" rel="noopener">اشترك في النسخة المكتبية على واتساب</a>
+  </section>
+
+  <section id="faq">
+    <h2>أسئلة شائعة</h2>
+    <dl class="faq">
+      <dt>هل محتاج أكون محاسب عشان أستخدم ميزان؟</dt>
+      <dd>لأ. البرنامج بيعمل القيود من الفواتير، والتقارير بتطلع جاهزة. اللي بيعرف محاسبة هيلاقي دليل الحسابات والقيود ودفاتر الأستاذ زي ما هو متعود، واللي مش محاسب بيشتغل من الفواتير والتقارير.</dd>
+      <dt>هل البرنامج بيطلع تقارير ومركز مالي؟</dt>
+      <dd>أيوه، في ميزان تقارير للمبيعات والأرباح، وحركة الخزينة، وأرصدة العملاء والموردين، والمركز المالي.</dd>
+      <dt>هل ينفع لمحل صغير؟</dt>
+      <dd>أيوه، ميزان بيبدأ معاك من محل واحد، ولو كبرت وفتحت فرع تاني أو زوّدت مستخدمين، النظام بيمشي معاك.</dd>
+      <dt>هل فيه ضريبة القيمة المضافة؟</dt>
+      <dd>أيوه، في صفحة خاصة بضريبة القيمة المضافة بتحسبها على المبيعات والمشتريات.</dd>
+      <dt>فيه نسخة تجريبية؟</dt>
+      <dd>أيوه، النسخة التجريبية مجانية. ابعتلنا على واتساب 01002655282.</dd>
+      <dt>إيه الفرق بين النسخة المكتبية والنسخة الأونلاين؟</dt>
+      <dd>النسخة المكتبية بتتثبت على جهازك ومفعّلة مدى الحياة وبتشتغل من غير إنترنت. النسخة الأونلاين باشتراك شهري أو سنوي، وبتشتغل من أي جهاز على النت وبياناتك على السحابة.</dd>
+    </dl>
+  </section>
+
+  <div class="cta-box">
+    <p>عايز تشوف البرنامج شغال على شغلك انت؟ ابعتلنا على واتساب واطلب النسخة التجريبية، وهنظبطه معاك على نشاطك.</p>
+    <a class="btn-gold" href="https://wa.me/201002655282" target="_blank" rel="noopener">واتساب 01002655282</a>
+  </div>
+
+  <section class="rel">
+    <h2>اقرأ كمان</h2>
+    <ul>
+      <li><a href="kasher.html">برنامج كاشير للمحلات</a></li>
+      <li><a href="makhazen.html">برنامج مخزون ومبيعات</a></li>
+      <li><a href="./">الصفحة الرئيسية لبرنامج ميزان</a></li>
+    </ul>
+  </section>
+
+  <footer class="site">
+    برنامج ميزان — كاشير ومحاسبة ومخزون للمحلات والشركات في مصر. للتواصل: واتساب 01002655282.<br>
+    المميزات كما هي في 26 نوفمبر 2026 وممكن تتغير، وهنبلغك بأي تغيير قبل التفعيل. إرسال الطلب مش بيلزمك بأي دفع.
+  </footer>
+</div>
+</body>
+</html>
