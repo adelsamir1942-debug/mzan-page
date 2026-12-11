@@ -313,7 +313,81 @@ footer {
 .rel ul{line-height:2;padding-inline-start:20px}
 footer.site{margin:38px 0 26px;font-size:13px;line-height:1.9;opacity:.85}
 footer.site a{color:inherit}
+/* عرض النسخة المكتبية */
+.offer-band {
+  margin-top: 20px;
+  background: linear-gradient(165deg, var(--green-1) 0%, var(--green-2) 60%, var(--green-3) 100%);
+  border: 1.5px solid var(--gold);
+  border-radius: 20px;
+  padding: 26px 18px 24px;
+  text-align: center;
+  color: #e8eefb;
+}
+.offer-band .ob-kicker {
+  display: inline-block;
+  background: var(--gold);
+  color: #101f3c;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 4px 16px;
+  border-radius: 999px;
+}
+.offer-band h2 {
+  color: var(--gold-2);
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.6;
+  margin: 12px auto 0;
+  max-width: 640px;
+}
+.offer-prices {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 16px 0 4px;
+}
+.offer-price {
+  flex: 1 1 190px;
+  max-width: 250px;
+  background: rgba(255,255,255,.05);
+  border: 1px solid #2a4477;
+  border-radius: 14px;
+  padding: 12px 10px;
+}
+.offer-price .op-label { font-size: 13px; color: #9fb0d0; font-weight: 700; }
+.offer-price .op-now { font-size: 21px; font-weight: 800; color: var(--gold-2); margin-top: 2px; }
+.offer-price .op-was { font-size: 14px; color: #93a2bf; }
+.offer-price .op-was s { color: #d08a8a; }
+.offer-deadline {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 16px;
+  border: 1.5px solid var(--gold);
+  border-radius: 999px;
+  color: var(--gold-2);
+  font-weight: 700;
+  font-size: 14px;
+}
+.offer-phone { margin-top: 12px; font-size: 16px; font-weight: 700; color: #e8eefb; }
+.offer-phone a { color: var(--gold-2); text-decoration: none; direction: ltr; display: inline-block; }
+.social-row { margin-top: 18px; text-align: center; }
+.social-row h3 { font-size: 16px; color: var(--ink); font-weight: 800; margin-bottom: 10px; }
+.social-row .sr-links { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.social-row .sr-links a {
+  display: inline-block;
+  padding: 9px 16px;
+  border: 1.5px solid #cfc6a8;
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #16294f;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+.social-row .sr-links a:hover { border-color: var(--gold); background: #fbf6e6; }
 </style>
+
 </head>
 <body>
 <div id="open-browser-hint" hidden>
@@ -377,6 +451,37 @@ footer.site a{color:inherit}
       <p class="login-line"><a href="https://adelsamir699-maker.github.io" target="_blank" rel="noopener">عندي حساب</a></p>
     </div>
   </div>
+
+  <section class="offer-band" id="desktop-offer" aria-label="عرض النسخة المكتبية من ميزان">
+    <span class="ob-kicker">عرض محدود</span>
+    <h2>النسخة المكتبية من ميزان — البرنامج على جهازك، شغال بدون إنترنت.</h2>
+    <div class="offer-prices">
+      <div class="offer-price">
+        <div class="op-label">سنة</div>
+        <div class="op-now">1,500 جنيه</div>
+        <div class="op-was">بدل <s>2,000</s></div>
+      </div>
+      <div class="offer-price">
+        <div class="op-label">مدى الحياة</div>
+        <div class="op-now">3,000 جنيه</div>
+        <div class="op-was">بدل <s>6,000</s></div>
+      </div>
+    </div>
+    <div class="offer-deadline">العرض لحد 31 ديسمبر</div>
+    <p class="offer-phone">كلمنا: <a href="tel:+201002655282">010026655282</a></p>
+    <a class="btn-gold" href="https://wa.me/201002655282" target="_blank" rel="noopener">كلمنا على واتساب</a>
+  </section>
+
+  <section class="social-row" aria-label="روابط ميزان">
+    <h3>تابع ميزان</h3>
+    <div class="sr-links">
+      <a href="https://wa.me/201002655282" target="_blank" rel="noopener">واتساب</a>
+      <a href="https://www.facebook.com/share/1JmzXJTFwf/" target="_blank" rel="noopener">برامج ميزان على فيسبوك</a>
+      <a href="https://www.youtube.com/channel/UCWcZs66Pc_5Lyx4EhnuGJVA" target="_blank" rel="noopener">قناة يوتيوب</a>
+      <a href="https://www.tiktok.com/@adel7986" target="_blank" rel="noopener">تيك توك</a>
+      <a href="https://adelsamir699-maker.github.io/mizan-pharma-site/pharma/">ميزان فارما</a>
+    </div>
+  </section>
 
   <section class="partner-band" id="partners" aria-label="شركاء ميزان">
     <span class="pb-k">برنامج الشركاء</span>
